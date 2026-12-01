@@ -665,7 +665,7 @@ ggsave('values_beta_Adec_indices.png', path = "output/fig/beta/indices/", dpi = 
 data_pca <- select(data,-Sample)
 
 data_pca <- select(data_pca,-c("10_A","100_A","14_A","21_A","77_A","30_A","66_2_A",
-                               "40_A","55_A","66_1_A","9_A"))
+                               "40_A","55_A","66_1_A","9_A","60_A"))
 
 PCA_results <- PCA(data_pca)
 PCA_results_t <- PCA(t(data_pca))
@@ -714,7 +714,7 @@ fviz_pca_ind(PCA_results_t,addEllipses = F,repel = T,col.ind = "royalblue"
 data <- read_csv("data/beta/beta_values_mite_wide_mite_A.csv")
 
 data_clust <- select(data,-c(Sample,"10_A","100_A","14_A","21_A","77_A","30_A","66_2_A",
-                               "40_A","55_A","66_1_A","9_A"))
+                               "40_A","55_A","66_1_A","9_A","60_A"))
 
 wcss <- function(X, cl) sum(sapply(unique(cl), function(g){ p <- X[cl == g, , drop = FALSE]; sum(sweep(p, 2, colMeans(p))^2) }))
 
@@ -803,7 +803,7 @@ data <- read_csv("data/beta/beta_values_mite_wide_mite_A_relat.csv")
 data_pca <- select(data,-Sample)
 
 data_pca <- select(data_pca,-c("10_A","100_A","14_A","21_A","77_A","30_A","66_2_A",
-                               "40_A","55_A","66_1_A","9_A"))
+                               "40_A","55_A","66_1_A","9_A","60_A"))
 
 
 PCA_results <- PCA(data_pca)
@@ -842,7 +842,7 @@ data <- read_csv("data/beta/beta_values_mite_wide_mite_A_hellinger.csv")
 data_pca <- select(data,-Sample)
 
 data_pca <- select(data_pca,-c("10_A","100_A","14_A","21_A","77_A","30_A","66_2_A",
-                               "40_A","55_A","66_1_A","9_A"))
+                               "40_A","55_A","66_1_A","9_A","60_A"))
 
 PCA_results <- PCA(data_pca)
 PCA_results_t <- PCA(t(data_pca))
